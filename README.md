@@ -53,7 +53,6 @@ I like work where the model is only one part of the system: provider fallbacks, 
 `PyTorch` `Hugging Face` `LLM fine-tuning` `Gradio` · [**Live demo →**](https://huggingface.co/spaces/shri171981/genai_sentiment_classifier)
 
 ### 🏋️ Fitness Tracker: log workouts in plain English
-[**Repo →**](https://github.com/SHRI171981/fitness-tracker)
 
 Type "3 sets of curls, 15kg, 15 reps" and a Gemini agent parses it, matches it to your existing exercises, prevents duplicates and saves it. Logging time dropped from **10s to 2s**. Built solo as three independently deployed services: a React frontend, a FastAPI backend and an MCP server that exposes the database as tools to the agent.
 
@@ -79,7 +78,6 @@ CNN face detection, 128-dimensional embeddings, nearest-match search and a brows
 `FastAPI` `dlib` `NumPy`
 
 ### ♟️ Quoridor Bot
-[**Repo →**](https://github.com/SHRI171981/quoridor-bot)
 
 A Quoridor rules engine in **C++17**, exposed to Python through pybind11, wrapped in a FastAPI backend with a React frontend. The engine owns the rules (pawn jumps, wall placement, shortest-path checks, undo, replayable history) and the bots are built on top of it. Finished games are saved to PostgreSQL for replay.
 
@@ -93,6 +91,5 @@ A Quoridor rules engine in **C++17**, exposed to Python through pybind11, wrappe
 
 Looking for AI/ML or Python backend roles. The fastest way to reach me is [email](mailto:shrinidhikumar.2003@gmail.com) or [LinkedIn](https://www.linkedin.com/in/shrinidhi-kumar/).
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHRI171981&layout=compact&hide_border=true" alt="Top languages" height="150"/>
 
 </div>
