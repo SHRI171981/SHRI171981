@@ -10,7 +10,7 @@ I build production LLM systems and the backends behind them, from voice agents t
 [![Email](https://img.shields.io/badge/Email-shrinidhikumar.2003%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shrinidhikumar.2003@gmail.com)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-shri171981-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/shri171981)
 
-📍 Pune, India &nbsp;·&nbsp; 💼 Open to AI/ML and Python backend roles &nbsp;·&nbsp; ⚡ Available to join immediately
+📍 Pune, India &nbsp;·&nbsp;
 
 </div>
 
