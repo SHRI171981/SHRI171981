@@ -10,23 +10,21 @@ I build production LLM systems and the backends behind them, from voice agents t
 [![Email](https://img.shields.io/badge/Email-shrinidhikumar.2003%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shrinidhikumar.2003@gmail.com)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-shri171981-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/shri171981)
 
-📍 Pune, India &nbsp;·&nbsp;
+📍 Pune, India &nbsp;·&nbsp; 💼 Open to AI/ML and Python backend roles &nbsp;·&nbsp; ⚡ Available to join immediately
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-I'm an AI/ML developer with 1.5 years of experience shipping LLM features to production. At **Atomic Loops** I work on a production AI phone assistant for a France-based, YC-funded startup and on an automated market-research platform.
+I like taking a fuzzy idea and turning it into something that actually runs. I'm most at home where AI meets plain, reliable engineering: the model is only one piece, and what happens when it's wrong, slow or down decides whether people can trust it.
 
-I like work where the model is only one part of the system: provider fallbacks, evaluation, validation, slow queries and clean APIs matter as much as the prompt.
+I learn by building. Most of what I know came from shipping things solo, breaking them, and working out why.
 
-- 🎓 **BS in Data Science & Programming**, IIT Madras (CGPA 9.27)
-- 🎓 **MSc in Data Science & Big Data Analytics**, MIT World Peace University (CGPA 8.91)
-- 🏅 **Reliance Foundation Postgraduate Scholar 2024–25**, top 100 in India from 20,000+ applicants
-- 🧑‍🏫 Session instructor for *Introduction to Python* at IIT Madras
-- 🤖 I use Claude Code and other agentic tools every day, and I review every diff they write
+Away from the keyboard, it's **chess** and the **gym**. Chess taught me to think a few moves ahead (it's also why I wrote a Quoridor engine), and lifting taught me that progress is just showing up and logging the reps (which is how my workout tracker happened).
+
+📍 Based in Pune · ⚡ Work smart, then work hard · 🤝 Always up for a good problem
 
 ---
 
