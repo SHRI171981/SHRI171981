@@ -43,31 +43,6 @@ I like work where the model is only one part of the system: provider fallbacks, 
 
 ---
 
-## 🚀 Main Projects
-
-### 🎙️ AI phone assistant for car dealerships
-*Atomic Loops · 2026 · production*
-
-A France-based, YC-funded startup's assistant that answers dealership phone calls, books appointments and routes calls. The platform spans several backend services, 10+ CRM, dealer-management and telephony integrations, and a dashboard in 12 languages.
-
-- Built a **three-tier LLM fallback chain** (Azure OpenAI France → Azure OpenAI Germany → Gemini) across 3 backend services. Timeouts were tuned from 100-run p95 benchmarks, so a provider outage is invisible to callers.
-- Integrated the agent with CRM and dealer-management systems such as Zoho for customer recognition, call logging and lead creation.
-- Cut a dashboard page load by about 60% (**8.4s → 3.4s** for a 1,000-user group) by removing an N+1 query, and fixed false booking confirmations.
-
-`Python` `FastAPI` `Azure OpenAI` `Gemini` `STT/TTS` `CRM/DMS integrations`
-
-### 📊 Market-research AI automation
-*Atomic Loops · 2025–2026 · production*
-
-A platform that generates full market-research reports: a knowledge base of **15 domains and 84 subdomains**, a 6-level valuation hierarchy, regional and country breakdowns, and 20+ report sections such as PESTEL, Porter's Five Forces and SWOT.
-
-- Engineered the LLM pipeline for client research descriptions, cutting each from **6 hours to 2 minutes**.
-- Built an internal-linking script using cosine-similarity search over title embeddings plus an n-gram sliding window, matching against **60,000 titles** in milliseconds. The links lifted multiple titles into the **top 10** search rankings.
-
-`Python` `LLM pipelines` `Embeddings` `Semantic search`
-
----
-
 ## ⭐ Featured Projects
 
 ### 🧠 Emotion Classification: fine-tuned transformer ensemble
